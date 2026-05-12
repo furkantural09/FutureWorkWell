@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345566619096",
+    "project_id": "future-work-well-4692f",
+    "storage_bucket": "future-work-well-4692f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345566619096:android:5d24cf6e69fb01de173ead",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBneXJAUjzA0SHHCQoVr6ToKsKXn6UPAHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
