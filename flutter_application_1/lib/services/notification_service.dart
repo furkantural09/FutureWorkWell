@@ -87,7 +87,7 @@ class NotificationService {
       'Kısa bir egzersiz yap.',
       tz.TZDateTime.from(target, tz.local),
       _breakDetails(),
-      androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
+      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       matchDateTimeComponents: DateTimeComponents.dateAndTime,
     );
   }
